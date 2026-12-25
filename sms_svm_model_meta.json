@@ -1,0 +1,9 @@
+{
+  "model_file": "sms_svm_model.pkl",
+  "india_holdout_sha256": "afc346f26ee93c4d49778cef13996eb0315d4d34e57993aff7871b0fb4c68b4b",
+  "language_holdout_sha256": "f77b72649238403182f6add0e49cc5a99da0220c35abcd931530c0c81d6436c1",
+  "india_holdout_rows": 425,
+  "language_holdout_rows": 14,
+  "holdout_template_groups_excluded_from_training": 439,
+  "score_note": "Model scores are not calibrated fraud probabilities."
+}

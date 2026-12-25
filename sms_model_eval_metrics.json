@@ -1,0 +1,99 @@
+{
+  "model_file": "sms_svm_model.pkl",
+  "evaluation_note": "Scores measure these fixed held-out datasets only; they do not guarantee real-world safety or fraud probability.",
+  "india_sms_template_grouped_holdout": {
+    "rows": 425,
+    "class_counts": {
+      "ham": 265,
+      "spam": 160
+    },
+    "accuracy_percent": 99.06,
+    "ham_precision_percent": 99.62,
+    "ham_recall_percent": 98.87,
+    "spam_precision_percent": 98.15,
+    "spam_recall_percent": 99.38,
+    "ham_false_positive_rate_percent": 1.13,
+    "spam_false_negative_rate_percent": 0.62,
+    "confusion_matrix_true_rows_predicted_columns_ham_spam": [
+      [
+        262,
+        3
+      ],
+      [
+        1,
+        159
+      ]
+    ],
+    "per_class_f1": {
+      "ham": 0.9924,
+      "spam": 0.9876
+    }
+  },
+  "hindi_hinglish_curated_starter_holdout": {
+    "rows": 14,
+    "class_counts": {
+      "ham": 8,
+      "spam": 6
+    },
+    "accuracy_percent": 100.0,
+    "ham_precision_percent": 100.0,
+    "ham_recall_percent": 100.0,
+    "spam_precision_percent": 100.0,
+    "spam_recall_percent": 100.0,
+    "ham_false_positive_rate_percent": 0.0,
+    "spam_false_negative_rate_percent": 0.0,
+    "confusion_matrix_true_rows_predicted_columns_ham_spam": [
+      [
+        8,
+        0
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "per_class_f1": {
+      "ham": 1.0,
+      "spam": 1.0
+    },
+    "caveat": "Very small curated starter set; not a representative Hindi/Hinglish performance estimate.",
+    "by_language": {
+      "Hindi-Devanagari": {
+        "rows": 4,
+        "gold_label_counts": {
+          "ham": 4
+        },
+        "both_labels_present": false,
+        "accuracy_percent_descriptive_only": 100.0,
+        "note": "Single-label slice; do not interpret as language performance."
+      },
+      "Hindi/Hinglish promotional": {
+        "rows": 3,
+        "gold_label_counts": {
+          "spam": 3
+        },
+        "both_labels_present": false,
+        "accuracy_percent_descriptive_only": 100.0,
+        "note": "Single-label slice; do not interpret as language performance."
+      },
+      "Hindi/Hinglish smishing": {
+        "rows": 3,
+        "gold_label_counts": {
+          "spam": 3
+        },
+        "both_labels_present": false,
+        "accuracy_percent_descriptive_only": 100.0,
+        "note": "Single-label slice; do not interpret as language performance."
+      },
+      "Hinglish-Roman": {
+        "rows": 4,
+        "gold_label_counts": {
+          "ham": 4
+        },
+        "both_labels_present": false,
+        "accuracy_percent_descriptive_only": 100.0,
+        "note": "Single-label slice; do not interpret as language performance."
+      }
+    }
+  }
+}

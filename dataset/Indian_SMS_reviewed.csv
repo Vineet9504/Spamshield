@@ -1,0 +1,57 @@
+﻿text,label,smishing_label,language,source
+मैं दस मिनट में घर पहुँच रहा हूँ।,ham,0,Hindi-Devanagari,curated starter examples
+कल की कक्षा सुबह नौ बजे शुरू होगी।,ham,0,Hindi-Devanagari,curated starter examples
+आपका बिजली बिल भुगतान सफल हुआ। धन्यवाद।,ham,0,Hindi-Devanagari,curated starter examples
+आपकी शिकायत संख्या 45821 दर्ज हो गई है। हमारी टीम जल्द संपर्क करेगी।,ham,0,Hindi-Devanagari,curated starter examples
+आपकी ट्रेन टिकट कल शाम छह बजे की है। समय से स्टेशन पहुँचें।,ham,0,Hindi-Devanagari,curated starter examples
+आपका पार्सल आज पहुँचा दिया गया है।,ham,0,Hindi-Devanagari,curated starter examples
+डॉक्टर से आपकी मुलाकात शुक्रवार शाम पाँच बजे तय है।,ham,0,Hindi-Devanagari,curated starter examples
+कृपया शाम को घर पहुँचकर मुझे फोन करना।,ham,0,Hindi-Devanagari,curated starter examples
+आपका सेवा अनुरोध पूरा हो गया है। विवरण के लिए आधिकारिक ऐप देखें।,ham,0,Hindi-Devanagari,curated starter examples
+आपकी Pay Later किस्त जमा हो गई है। धन्यवाद।,ham,0,Hindi-Devanagari,curated starter examples
+आपकी ऑनलाइन बैठक दोपहर तीन बजे शुरू होगी।,ham,0,Hindi-Devanagari,curated starter examples
+आपका बिजली कनेक्शन आवेदन प्राप्त हो गया है।,ham,0,Hindi-Devanagari,curated starter examples
+"मैं बाजार से निकल चुका हूँ, थोड़ी देर में पहुँचूँगा।",ham,0,Hindi-Devanagari,curated starter examples
+"आज स्कूल की छुट्टी है, बच्चों को लेने चार बजे आना।",ham,0,Hindi-Devanagari,curated starter examples
+आपका रिफंड मूल भुगतान माध्यम में भेज दिया गया है।,ham,0,Hindi-Devanagari,curated starter examples
+आपका मोबाइल रिचार्ज सफल रहा।,ham,0,Hindi-Devanagari,curated starter examples
+कल ऑफिस में मीटिंग 11 बजे रखी गई है।,ham,0,Hindi-Devanagari,curated starter examples
+आपके खाते से भुगतान कट गया है; रसीद ऐप में देखें।,ham,0,Hindi-Devanagari,curated starter examples
+Main 10 minute mein ghar pahunch raha hoon.,ham,0,Hinglish-Roman,curated starter examples
+Kal class subah 9 baje start hogi.,ham,0,Hinglish-Roman,curated starter examples
+Aapka bijli bill payment successfully receive ho gaya.,ham,0,Hinglish-Roman,curated starter examples
+"Aapki complaint number 45821 register ho gayi hai, team jaldi contact karegi.",ham,0,Hinglish-Roman,curated starter examples
+Aapki train ticket kal shaam 6 baje ki hai.,ham,0,Hinglish-Roman,curated starter examples
+Aapka parcel aaj deliver ho gaya hai.,ham,0,Hinglish-Roman,curated starter examples
+Doctor appointment Friday shaam 5 baje confirm hai.,ham,0,Hinglish-Roman,curated starter examples
+Ghar pahunch kar mujhe ek baar call kar dena.,ham,0,Hinglish-Roman,curated starter examples
+Aapka service request complete ho gaya; official app mein status check karein.,ham,0,Hinglish-Roman,curated starter examples
+Aapki Pay Later installment receive ho gayi. Thank you.,ham,0,Hinglish-Roman,curated starter examples
+Online meeting aaj dopahar 3 baje shuru hogi.,ham,0,Hinglish-Roman,curated starter examples
+Aapka electricity connection request receive ho gaya.,ham,0,Hinglish-Roman,curated starter examples
+"Main raste mein hoon, 15 minute mein pahunch jaunga.",ham,0,Hinglish-Roman,curated starter examples
+"School ki chhutti 1 baje hogi, gate par milna.",ham,0,Hinglish-Roman,curated starter examples
+Aapka refund original payment method mein process ho gaya.,ham,0,Hinglish-Roman,curated starter examples
+Aapka mobile recharge successful hai.,ham,0,Hinglish-Roman,curated starter examples
+Kal office meeting 11 baje conference room mein hai.,ham,0,Hinglish-Roman,curated starter examples
+Payment account se debit ho gaya; receipt app mein available hai.,ham,0,Hinglish-Roman,curated starter examples
+आज ही खरीदें और मोबाइल पर 50% की छूट पाएं। ऑफर सीमित समय के लिए है।,spam,0,Hindi/Hinglish promotional,curated starter examples
+घर बैठे रोज़ कमाई करें। नया ऐप डाउनलोड करें और आज ही शुरू करें।,spam,0,Hindi/Hinglish promotional,curated starter examples
+नया कैशबैक ऑफर! अभी रिचार्ज करें और अतिरिक्त लाभ पाएं।,spam,0,Hindi/Hinglish promotional,curated starter examples
+"सिर्फ आज के लिए विशेष सेल, अभी खरीदारी करें।",spam,0,Hindi/Hinglish promotional,curated starter examples
+हमारे प्रीमियम प्लान को सब्सक्राइब करें और शानदार डील पाएं।,spam,0,Hindi/Hinglish promotional,curated starter examples
+"Mobile par 50% discount pao, offer sirf aaj ke liye hai. Abhi shop karo.",spam,0,Hindi/Hinglish promotional,curated starter examples
+Ghar baithe daily earning ke liye hamara naya app download karein.,spam,0,Hindi/Hinglish promotional,curated starter examples
+"Aaj recharge par extra cashback, offer midnight tak valid hai.",spam,0,Hindi/Hinglish promotional,curated starter examples
+Limited time sale! Abhi order karein aur special deal paayein.,spam,0,Hindi/Hinglish promotional,curated starter examples
+Premium plan subscribe karein aur naye offers ka fayda uthayein.,spam,0,Hindi/Hinglish promotional,curated starter examples
+आपका बैंक खाता आज बंद होगा। चालू रखने के लिए अपना OTP इस लिंक पर भेजें https://secure-check.example,spam,1,Hindi/Hinglish smishing,curated starter examples
+"बधाई हो, आपने 25 लाख की लॉटरी जीती। इनाम पाने के लिए पहले प्रोसेसिंग फीस जमा करें।",spam,1,Hindi/Hinglish smishing,curated starter examples
+"अपना UPI PIN और कार्ड विवरण भेजें, तभी आपका कैशबैक जारी होगा।",spam,1,Hindi/Hinglish smishing,curated starter examples
+आपका KYC आज समाप्त हो रहा है। खाता बचाने के लिए पासवर्ड और OTP अभी दर्ज करें।,spam,1,Hindi/Hinglish smishing,curated starter examples
+बिजली कनेक्शन काट दिया जाएगा। तुरंत भुगतान और कार्ड जानकारी इस लिंक पर दें https://bill-help.example,spam,1,Hindi/Hinglish smishing,curated starter examples
+Aapka bank account aaj block ho jayega. OTP aur PIN verify karne ke liye https://bank-check.example par click karein.,spam,1,Hindi/Hinglish smishing,curated starter examples
+Lottery mein 25 lakh jeete hain. Prize claim karne se pehle processing fee bhejo.,spam,1,Hindi/Hinglish smishing,curated starter examples
+Cashback release karne ke liye apna UPI PIN aur card details share karo.,spam,1,Hindi/Hinglish smishing,curated starter examples
+Aapka KYC expire ho raha hai. Account bachane ke liye password aur OTP abhi bhejein.,spam,1,Hindi/Hinglish smishing,curated starter examples
+Bijli connection band hoga. Turant fee pay karein aur card details https://power-help.example par enter karein.,spam,1,Hindi/Hinglish smishing,curated starter examples

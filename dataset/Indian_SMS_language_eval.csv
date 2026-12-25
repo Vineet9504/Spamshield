@@ -1,0 +1,15 @@
+﻿case_id,text,label,smishing_label,language,source
+2e9b84121edb5b7a,आपकी ऑनलाइन बैठक दोपहर तीन बजे शुरू होगी।,ham,0,Hindi-Devanagari,curated starter examples
+499462d650eea94c,आपका बिजली बिल भुगतान सफल हुआ। धन्यवाद।,ham,0,Hindi-Devanagari,curated starter examples
+5292c34a9670eb53,Limited time sale! Abhi order karein aur special deal paayein.,spam,0,Hindi/Hinglish promotional,curated starter examples
+a3893991f9acfb1d,कल ऑफिस में मीटिंग 11 बजे रखी गई है।,ham,0,Hindi-Devanagari,curated starter examples
+abcf18e0ef6a1eea,कृपया शाम को घर पहुँचकर मुझे फोन करना।,ham,0,Hindi-Devanagari,curated starter examples
+b14c81bd0bfa1bf3,Cashback release karne ke liye apna UPI PIN aur card details share karo.,spam,1,Hindi/Hinglish smishing,curated starter examples
+be658bde2686d22b,Aapka mobile recharge successful hai.,ham,0,Hinglish-Roman,curated starter examples
+cd3c8b9b77d77078,हमारे प्रीमियम प्लान को सब्सक्राइब करें और शानदार डील पाएं।,spam,0,Hindi/Hinglish promotional,curated starter examples
+d404446914694012,Lottery mein 25 lakh jeete hain. Prize claim karne se pehle processing fee bhejo.,spam,1,Hindi/Hinglish smishing,curated starter examples
+d591e44c5477eb01,Aapka KYC expire ho raha hai. Account bachane ke liye password aur OTP abhi bhejein.,spam,1,Hindi/Hinglish smishing,curated starter examples
+d6f5b565c3e49a47,Aapka electricity connection request receive ho gaya.,ham,0,Hinglish-Roman,curated starter examples
+e223396e758e8350,नया कैशबैक ऑफर! अभी रिचार्ज करें और अतिरिक्त लाभ पाएं।,spam,0,Hindi/Hinglish promotional,curated starter examples
+f92e3fd5d3e4a67f,Online meeting aaj dopahar 3 baje shuru hogi.,ham,0,Hinglish-Roman,curated starter examples
+fc8ca53fe51478b8,"Main raste mein hoon, 15 minute mein pahunch jaunga.",ham,0,Hinglish-Roman,curated starter examples
